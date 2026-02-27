@@ -1,0 +1,72 @@
+[
+  {
+    "_id": "1772136156469",
+    "username": "sharanu",
+    "email": "sharanuhalappagol07@gmail.com",
+    "mobile": "7892085144",
+    "password": "$2b$10$nRzzWZLUKL4WGkqkDRIaO.O/Wb753WOnfjoYkBgyPqWVZRaIojUdS",
+    "role": "user",
+    "createdAt": "2026-02-26T20:02:36.470Z",
+    "updatedAt": "2026-02-26T20:02:36.470Z"
+  },
+  {
+    "_id": "1772136270331",
+    "username": "sandy",
+    "email": "sandy07@gmail.com",
+    "mobile": "7892085144",
+    "password": "$2b$10$8TcpK1NYnReT6KHZtk9kFORnd6ZzWAaynuV4EHhAwhqJoPxAGsKsW",
+    "role": "user",
+    "createdAt": "2026-02-26T20:04:30.331Z",
+    "updatedAt": "2026-02-26T20:04:30.331Z"
+  },
+  {
+    "_id": "1772136947246",
+    "username": "shivraj",
+    "email": "shivraj@gmail.com",
+    "mobile": "7483164270",
+    "password": "$2b$10$JxbYjM0X7ZFngRqdRZHddeX41aye5OkC06zZLJHZu96YOQ6ydg3ce",
+    "role": "user",
+    "createdAt": "2026-02-26T20:15:47.246Z",
+    "updatedAt": "2026-02-26T20:15:47.246Z"
+  },
+  {
+    "_id": "1772137186106",
+    "username": "siddu",
+    "email": "siddu@gmail.com",
+    "mobile": "8088076818",
+    "password": "$2b$10$pvd8iU.G5oyxcH8nQ8CzqOoWjrzwBpBB6/EknF8Sp7bX5E.XINRnq",
+    "role": "user",
+    "createdAt": "2026-02-26T20:19:46.106Z",
+    "updatedAt": "2026-02-26T20:19:46.106Z"
+  },
+  {
+    "_id": "1772169878208",
+    "username": "testuser123",
+    "email": "test@example.com",
+    "mobile": "1234567890",
+    "password": "$2b$10$aLc6tSOyPcUwdLASgm7iYuFYuUqZOX45GCC4SDRFF2qFwOB3RdUi2",
+    "role": "user",
+    "createdAt": "2026-02-27T05:24:38.208Z",
+    "updatedAt": "2026-02-27T05:24:38.210Z"
+  },
+  {
+    "_id": "1772170080830",
+    "username": "chinni",
+    "email": "swati@gmail.com",
+    "mobile": "7022345137",
+    "password": "$2b$10$MZsI01ApJeKnouYXFaBNzuomfUoXd0kv4BufoMiuR0XlLhZerkXqO",
+    "role": "user",
+    "createdAt": "2026-02-27T05:28:00.830Z",
+    "updatedAt": "2026-02-27T05:28:00.830Z"
+  },
+  {
+    "_id": "1772170629071",
+    "username": "sony",
+    "email": "sony123@gmail.com",
+    "mobile": "8296587777",
+    "password": "$2b$10$QHyCtvtc70dOeINEY.bKTOo3f61hKxrwPqSxpuAty1of6lOiEZdtS",
+    "role": "user",
+    "createdAt": "2026-02-27T05:37:09.071Z",
+    "updatedAt": "2026-02-27T05:37:09.071Z"
+  }
+]
